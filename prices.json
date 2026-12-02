@@ -1,9 +1,9 @@
 {
-  "last_updated": "02 Dec 2026 03:29 IST",
+  "last_updated": "02 Dec 2026 08:52 IST",
   "total_models": 436,
-  "prices_found": 316,
-  "prices_missing": 120,
-  "coverage_pct": 72.5,
+  "prices_found": 329,
+  "prices_missing": 107,
+  "coverage_pct": 75.5,
   "failed_models": [],
   "phones": [
     {
@@ -280,10 +280,10 @@
       "model": "OnePlus Nord CE 4 Lite",
       "brand": "OnePlus",
       "type": "comp",
-      "price": "₹1,222",
-      "price_num": 1222,
+      "price": "₹1,144",
+      "price_num": 1144,
       "source": "flipkart",
-      "scraped_at": "2026-08-05T09:21:12.526950+05:30"
+      "scraped_at": "2026-12-02T08:44:25.642993+05:30"
     },
     {
       "model": "OnePlus Nord CE 4",
@@ -292,7 +292,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-05T09:21:05.420750+05:30"
+      "scraped_at": "2026-12-02T08:44:19.516243+05:30"
     },
     {
       "model": "OnePlus Nord CE5",
@@ -301,7 +301,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T08:47:29.512753+05:30"
+      "scraped_at": "2026-12-02T08:44:31.574915+05:30"
     },
     {
       "model": "OnePlus Nord 4",
@@ -310,7 +310,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:41:36.433603+05:30"
+      "scraped_at": "2026-12-02T08:44:00.948326+05:30"
     },
     {
       "model": "OnePlus Nord 5",
@@ -319,34 +319,34 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-07-25T09:22:00.920996+05:30"
+      "scraped_at": "2026-12-02T08:44:07.119373+05:30"
     },
     {
       "model": "OnePlus 13R",
       "brand": "OnePlus",
       "type": "comp",
-      "price": "₹1,599",
-      "price_num": 1599,
+      "price": "₹2,198",
+      "price_num": 2198,
       "source": "flipkart",
-      "scraped_at": "2026-08-04T09:24:25.758082+05:30"
+      "scraped_at": "2026-12-02T08:43:36.480309+05:30"
     },
     {
       "model": "OnePlus 13",
       "brand": "OnePlus",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,079",
+      "price_num": 1079,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T08:44:16.171275+05:30"
+      "scraped_at": "2026-12-02T08:43:30.496874+05:30"
     },
     {
       "model": "OnePlus 15 5G",
       "brand": "OnePlus",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,059",
+      "price_num": 1059,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:41:23.771472+05:30"
+      "scraped_at": "2026-12-02T08:43:48.621975+05:30"
     },
     {
       "model": "Realme 14 Pro 5G",
@@ -454,7 +454,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:05:38.496190+05:30"
+      "scraped_at": "2026-12-02T08:51:30.350161+05:30"
     },
     {
       "model": "Xiaomi 15",
@@ -481,34 +481,34 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-05T09:15:22.148877+05:30"
+      "scraped_at": "2026-12-02T08:41:36.886601+05:30"
     },
     {
       "model": "IQOO Neo 10",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=iqoo%20neo%2010&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:02 IST"
+      "brand": "IQOO",
+      "type": "comp",
+      "price": "₹1,273",
+      "price_num": 1273,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:41:30.815667+05:30"
     },
     {
       "model": "iQOO 13",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=iqoo%2013&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:02 IST"
+      "brand": "IQOO",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:41:06.258518+05:30"
     },
     {
       "model": "iQOO 15",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=iqoo%2015&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:03 IST"
+      "brand": "IQOO",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:41:12.444404+05:30"
     },
     {
       "model": "Vivo T4R 5G",
@@ -562,25 +562,25 @@
       "price": "₹1,219",
       "price_num": 1219,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:36:54.371104+05:30"
+      "scraped_at": "2026-12-02T08:48:04.486108+05:30"
     },
     {
       "model": "Oppo F31 5G",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,130",
-      "price_num": 1130,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:14:15.350905+05:30"
+      "scraped_at": "2026-12-02T08:46:50.607588+05:30"
     },
     {
       "model": "Oppo Reno 15",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,195",
-      "price_num": 1195,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:00:55.325752+05:30"
+      "scraped_at": "2026-12-02T08:49:45.564744+05:30"
     },
     {
       "model": "Oppo Find X8",
@@ -589,7 +589,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T08:55:11.446439+05:30"
+      "scraped_at": "2026-12-02T08:47:21.365719+05:30"
     },
     {
       "model": "Oppo Find X9",
@@ -598,25 +598,25 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:52:11.822725+05:30"
+      "scraped_at": "2026-12-02T08:47:46.174536+05:30"
     },
     {
       "model": "CMF Phone 2 Pro",
       "brand": "Nothing",
       "type": "comp",
-      "price": "₹1,307",
-      "price_num": 1307,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:02:42.134770+05:30"
+      "scraped_at": "2026-12-02T08:42:25.905235+05:30"
     },
     {
       "model": "Nothing Phone 3A",
       "brand": "Nothing",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,299",
+      "price_num": 1299,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:24:01.457841+05:30"
+      "scraped_at": "2026-12-02T08:42:52.025244+05:30"
     },
     {
       "model": "Nothing Phone 3A Pro",
@@ -625,7 +625,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:40:01.460500+05:30"
+      "scraped_at": "2026-12-02T08:43:10.386492+05:30"
     },
     {
       "model": "Nothing Phone 3",
@@ -634,7 +634,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:23:54.932587+05:30"
+      "scraped_at": "2026-12-02T08:42:46.078377+05:30"
     },
     {
       "model": "ZERO 40 5G",
@@ -1174,7 +1174,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:37:09.834950+05:30"
+      "scraped_at": "2026-12-02T08:41:49.090215+05:30"
     },
     {
       "model": "IQOO Z10x",
@@ -1183,7 +1183,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:37:23.633254+05:30"
+      "scraped_at": "2026-12-02T08:42:00.977214+05:30"
     },
     {
       "model": "IQOO Z11x",
@@ -1192,7 +1192,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:37:29.683142+05:30"
+      "scraped_at": "2026-12-02T08:42:06.973869+05:30"
     },
     {
       "model": "IQOO Z10R",
@@ -1201,7 +1201,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:37:16.985878+05:30"
+      "scraped_at": "2026-12-02T08:41:55.003243+05:30"
     },
     {
       "model": "IQOO Z10 5G",
@@ -1210,25 +1210,25 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:37:02.916619+05:30"
+      "scraped_at": "2026-12-02T08:41:42.987099+05:30"
     },
     {
       "model": "iQOO 15R",
       "brand": "IQOO",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:09:12.928234+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:41:24.774807+05:30"
     },
     {
       "model": "CMF Phone 1",
       "brand": "Nothing",
       "type": "comp",
-      "price": "₹1,018",
-      "price_num": 1018,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:37:43.256140+05:30"
+      "scraped_at": "2026-12-02T08:42:19.033471+05:30"
     },
     {
       "model": "Nothing Phone 3A Lite",
@@ -1237,25 +1237,25 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:39:54.782351+05:30"
+      "scraped_at": "2026-12-02T08:43:04.280408+05:30"
     },
     {
       "model": "Nothing Phone 2A",
       "brand": "Nothing",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,297",
+      "price_num": 1297,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:02:48.385738+05:30"
+      "scraped_at": "2026-12-02T08:42:32.246046+05:30"
     },
     {
       "model": "Nothing Phone 2A Plus",
       "brand": "Nothing",
       "type": "comp",
-      "price": "₹1,090",
-      "price_num": 1090,
+      "price": "₹1,028",
+      "price_num": 1028,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:23:48.511108+05:30"
+      "scraped_at": "2026-12-02T08:42:39.863587+05:30"
     },
     {
       "model": "Nothing Phone 4A",
@@ -1264,7 +1264,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:40:07.933175+05:30"
+      "scraped_at": "2026-12-02T08:43:18.435701+05:30"
     },
     {
       "model": "Nothing Phone 4A Pro",
@@ -1273,25 +1273,25 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T08:44:09.586119+05:30"
+      "scraped_at": "2026-12-02T08:43:24.441263+05:30"
     },
     {
       "model": "OnePlus 13S",
       "brand": "OnePlus",
       "type": "comp",
-      "price": "₹1,284",
-      "price_num": 1284,
+      "price": "₹1,079",
+      "price_num": 1079,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:41:17.156805+05:30"
+      "scraped_at": "2026-12-02T08:43:42.441372+05:30"
     },
     {
       "model": "OnePlus 15R 5G",
       "brand": "OnePlus",
       "type": "comp",
-      "price": "₹1,200",
-      "price_num": 1200,
+      "price": "₹1,100",
+      "price_num": 1100,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:41:29.767398+05:30"
+      "scraped_at": "2026-12-02T08:43:54.711887+05:30"
     },
     {
       "model": "OnePlus Open",
@@ -1300,7 +1300,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T08:47:35.855958+05:30"
+      "scraped_at": "2026-12-02T08:44:37.918093+05:30"
     },
     {
       "model": "Oppo A5x 4G",
@@ -1309,16 +1309,16 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:28.960339+05:30"
+      "scraped_at": "2026-12-02T08:45:47.519691+05:30"
     },
     {
       "model": "Oppo A5x 5G",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,205",
+      "price_num": 1205,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:36.094745+05:30"
+      "scraped_at": "2026-12-02T08:45:53.708025+05:30"
     },
     {
       "model": "Oppo K14x 5G",
@@ -1327,7 +1327,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:37:34.672750+05:30"
+      "scraped_at": "2026-12-02T08:48:48.756080+05:30"
     },
     {
       "model": "Oppo A5 5G",
@@ -1336,16 +1336,16 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:15.206510+05:30"
+      "scraped_at": "2026-12-02T08:45:35.178230+05:30"
     },
     {
       "model": "Oppo A6x 5G",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,259",
+      "price_num": 1259,
       "source": "flipkart",
-      "scraped_at": "2026-08-05T09:25:26.510105+05:30"
+      "scraped_at": "2026-12-02T08:46:25.365371+05:30"
     },
     {
       "model": "Oppo F29 Pro 5G",
@@ -1354,7 +1354,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:14:08.727842+05:30"
+      "scraped_at": "2026-12-02T08:46:44.507885+05:30"
     },
     {
       "model": "Oppo A6 5G",
@@ -1363,61 +1363,61 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:42.040214+05:30"
+      "scraped_at": "2026-12-02T08:45:59.900525+05:30"
     },
     {
       "model": "Oppo A6 Pro 5G",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,220",
+      "price_num": 1220,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:48.725553+05:30"
+      "scraped_at": "2026-12-02T08:46:06.057240+05:30"
     },
     {
       "model": "Oppo K13 Turbo",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,740",
-      "price_num": 1740,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:37:01.307445+05:30"
+      "scraped_at": "2026-12-02T08:48:10.803737+05:30"
     },
     {
       "model": "Oppo F31 Pro 5G",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,244",
-      "price_num": 1244,
+      "price": "₹1,207",
+      "price_num": 1207,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:14:22.155390+05:30"
+      "scraped_at": "2026-12-02T08:46:56.700416+05:30"
     },
     {
       "model": "Oppo Reno 15C",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,486",
+      "price_num": 1486,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:21:52.539871+05:30"
+      "scraped_at": "2026-12-02T08:50:04.045296+05:30"
     },
     {
       "model": "Oppo F31 Pro+ 5G",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,244",
-      "price_num": 1244,
+      "price": "₹1,197",
+      "price_num": 1197,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:14:29.050325+05:30"
+      "scraped_at": "2026-12-02T08:47:02.780997+05:30"
     },
     {
       "model": "Oppo K13 Turbo Pro",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,740",
-      "price_num": 1740,
+      "price": "₹1,263",
+      "price_num": 1263,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:37:07.994230+05:30"
+      "scraped_at": "2026-12-02T08:48:18.251761+05:30"
     },
     {
       "model": "Oppo Reno 15 Pro Mini",
@@ -1426,7 +1426,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:21:43.353119+05:30"
+      "scraped_at": "2026-12-02T08:49:57.945055+05:30"
     },
     {
       "model": "Oppo Reno 15 Pro",
@@ -1435,7 +1435,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:01:02.266299+05:30"
+      "scraped_at": "2026-12-02T08:49:51.730321+05:30"
     },
     {
       "model": "Oppo Find X8 Pro",
@@ -1444,7 +1444,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:52:05.282656+05:30"
+      "scraped_at": "2026-12-02T08:47:27.370891+05:30"
     },
     {
       "model": "Oppo Find X9 Pro",
@@ -1453,7 +1453,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:52:19.049316+05:30"
+      "scraped_at": "2026-12-02T08:47:52.155742+05:30"
     },
     {
       "model": "POCO C71",
@@ -1462,7 +1462,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:04:15.161198+05:30"
+      "scraped_at": "2026-12-02T08:50:53.766817+05:30"
     },
     {
       "model": "POCO C65",
@@ -1471,7 +1471,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-04T09:39:41.170523+05:30"
+      "scraped_at": "2026-12-02T08:50:47.405614+05:30"
     },
     {
       "model": "NOTE 50x 5G",
@@ -1876,7 +1876,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:04:00.965332+05:30"
+      "scraped_at": "2026-12-02T08:42:58.089750+05:30"
     },
     {
       "model": "Oppo A3",
@@ -1885,16 +1885,16 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:37:47.697038+05:30"
+      "scraped_at": "2026-12-02T08:45:09.694497+05:30"
     },
     {
       "model": "Oppo A3 Pro",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,283",
-      "price_num": 1283,
+      "price": "₹1,380",
+      "price_num": 1380,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:37:54.983978+05:30"
+      "scraped_at": "2026-12-02T08:45:15.656740+05:30"
     },
     {
       "model": "Oppo A3x",
@@ -1903,25 +1903,25 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:01.807491+05:30"
+      "scraped_at": "2026-12-02T08:45:23.123171+05:30"
     },
     {
       "model": "Oppo A3x 5G",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,162",
+      "price_num": 1162,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:08.617383+05:30"
+      "scraped_at": "2026-12-02T08:45:29.001090+05:30"
     },
     {
       "model": "Oppo A5 Pro",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,351",
-      "price_num": 1351,
+      "price": "₹1,338",
+      "price_num": 1338,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:21.755590+05:30"
+      "scraped_at": "2026-12-02T08:45:41.393732+05:30"
     },
     {
       "model": "Oppo A6s",
@@ -1930,7 +1930,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:38:54.753365+05:30"
+      "scraped_at": "2026-12-02T08:46:12.890665+05:30"
     },
     {
       "model": "Oppo A6s 5G",
@@ -1939,25 +1939,25 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:39:02.378229+05:30"
+      "scraped_at": "2026-12-02T08:46:19.207704+05:30"
     },
     {
       "model": "Oppo F27",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,172",
+      "price_num": 1172,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:13:54.596729+05:30"
+      "scraped_at": "2026-12-02T08:46:31.567844+05:30"
     },
     {
       "model": "Oppo F27 Pro+",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,209",
-      "price_num": 1209,
+      "price": "₹1,148",
+      "price_num": 1148,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:14:02.018573+05:30"
+      "scraped_at": "2026-12-02T08:46:38.008659+05:30"
     },
     {
       "model": "Oppo K12x",
@@ -1966,16 +1966,16 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-07-28T09:33:58.418981+05:30"
+      "scraped_at": "2026-12-02T08:47:58.307241+05:30"
     },
     {
       "model": "Oppo K13x",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,757",
-      "price_num": 1757,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:37:14.638216+05:30"
+      "scraped_at": "2026-12-02T08:48:24.319753+05:30"
     },
     {
       "model": "Oppo K14",
@@ -1984,7 +1984,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:37:21.406352+05:30"
+      "scraped_at": "2026-12-02T08:48:30.447514+05:30"
     },
     {
       "model": "Oppo K14 5G",
@@ -1993,79 +1993,79 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:37:27.921336+05:30"
+      "scraped_at": "2026-12-02T08:48:36.660467+05:30"
     },
     {
       "model": "Oppo Reno 11",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,342",
-      "price_num": 1342,
+      "price": "₹1,250",
+      "price_num": 1250,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:37:42.248987+05:30"
+      "scraped_at": "2026-12-02T08:48:54.857235+05:30"
     },
     {
       "model": "Oppo Reno 11 Pro",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,215",
-      "price_num": 1215,
+      "price": "₹1,130",
+      "price_num": 1130,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:55:32.364105+05:30"
+      "scraped_at": "2026-12-02T08:49:02.235682+05:30"
     },
     {
       "model": "Oppo Reno 12",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,488",
-      "price_num": 1488,
+      "price": "₹1,378",
+      "price_num": 1378,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:55:39.040720+05:30"
+      "scraped_at": "2026-12-02T08:49:08.721214+05:30"
     },
     {
       "model": "Oppo Reno 12 Pro",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,148",
+      "price_num": 1148,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:55:45.570510+05:30"
+      "scraped_at": "2026-12-02T08:49:14.872706+05:30"
     },
     {
       "model": "Oppo Reno 13",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,179",
-      "price_num": 1179,
+      "price": "₹1,129",
+      "price_num": 1129,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:55:52.586014+05:30"
+      "scraped_at": "2026-12-02T08:49:20.869246+05:30"
     },
     {
       "model": "Oppo Reno 13 Pro",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,299",
-      "price_num": 1299,
+      "price": "₹1,152",
+      "price_num": 1152,
       "source": "flipkart",
-      "scraped_at": "2026-08-05T09:31:39.624308+05:30"
+      "scraped_at": "2026-12-02T08:49:27.425009+05:30"
     },
     {
       "model": "Oppo Reno 14",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,303",
-      "price_num": 1303,
+      "price": "₹1,228",
+      "price_num": 1228,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:00:42.459613+05:30"
+      "scraped_at": "2026-12-02T08:49:33.507672+05:30"
     },
     {
       "model": "Oppo Reno 14 Pro",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,191",
-      "price_num": 1191,
+      "price": "₹2,095",
+      "price_num": 2095,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:00:48.687514+05:30"
+      "scraped_at": "2026-12-02T08:49:39.659840+05:30"
     },
     {
       "model": "POCO C61",
@@ -2074,7 +2074,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:41:37.950259+05:30"
+      "scraped_at": "2026-12-02T08:50:41.265377+05:30"
     },
     {
       "model": "POCO C75 5G",
@@ -2083,7 +2083,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T09:00:28.059998+05:30"
+      "scraped_at": "2026-12-02T08:50:59.949230+05:30"
     },
     {
       "model": "POCO C85",
@@ -2092,16 +2092,16 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-06T09:43:02.163143+05:30"
+      "scraped_at": "2026-12-02T08:51:18.391947+05:30"
     },
     {
       "model": "POCO C85x",
       "brand": "POCO",
       "type": "comp",
-      "price": "₹4,800",
-      "price_num": 4800,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-07-28T09:44:47.482859+05:30"
+      "scraped_at": "2026-12-02T08:51:24.244129+05:30"
     },
     {
       "model": "POCO M7 5G",
@@ -2110,7 +2110,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:05:45.319610+05:30"
+      "scraped_at": "2026-12-02T08:51:38.025014+05:30"
     },
     {
       "model": "POCO M7 Plus 5G",
@@ -2119,7 +2119,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T09:05:52.099617+05:30"
+      "scraped_at": "2026-12-02T08:51:44.069177+05:30"
     },
     {
       "model": "POCO M7 Pro",
@@ -2128,7 +2128,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-12T08:43:42.987484+05:30"
+      "scraped_at": "2026-12-02T08:51:50.897639+05:30"
     },
     {
       "model": "POCO M8 5G",
@@ -2137,7 +2137,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-10-05T11:35:23.639091+05:30"
+      "scraped_at": "2026-12-02T08:51:58.463592+05:30"
     },
     {
       "model": "POCO X7",
@@ -2146,7 +2146,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-10-05T11:35:29.758679+05:30"
+      "scraped_at": "2026-12-02T08:52:05.186551+05:30"
     },
     {
       "model": "POCO X8 Pro",
@@ -2542,7 +2542,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-05T09:20:59.020742+05:30"
+      "scraped_at": "2026-12-02T08:44:13.442651+05:30"
     },
     {
       "model": "Realme 16 5G",
@@ -3199,7 +3199,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:21:58.794317+05:30"
+      "scraped_at": "2026-12-02T08:50:10.117701+05:30"
     },
     {
       "model": "Oppo F33 Pro 5G",
@@ -3208,7 +3208,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:22:04.667596+05:30"
+      "scraped_at": "2026-12-02T08:50:16.490018+05:30"
     },
     {
       "model": "POCO C81",
@@ -3217,7 +3217,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T09:00:34.688233+05:30"
+      "scraped_at": "2026-12-02T08:51:05.905814+05:30"
     },
     {
       "model": "POCO C81x",
@@ -3226,7 +3226,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T09:00:41.797135+05:30"
+      "scraped_at": "2026-12-02T08:51:12.327682+05:30"
     },
     {
       "model": "Vivo X300 FE",
@@ -3289,7 +3289,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T08:47:42.360405+05:30"
+      "scraped_at": "2026-12-02T08:44:45.341586+05:30"
     },
     {
       "model": "OnePlus Nord CE 6 Lite",
@@ -3298,7 +3298,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-13T08:47:49.155217+05:30"
+      "scraped_at": "2026-12-02T08:44:51.475301+05:30"
     },
     {
       "model": "Oppo Find X9 Ultra",
@@ -3307,7 +3307,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:59:05.951277+05:30"
+      "scraped_at": "2026-12-02T08:50:22.892708+05:30"
     },
     {
       "model": "Oppo Find X9s",
@@ -3316,7 +3316,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:59:12.678292+05:30"
+      "scraped_at": "2026-12-02T08:50:28.863766+05:30"
     },
     {
       "model": "Samsung M47 5G",
@@ -3334,7 +3334,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:37:36.391604+05:30"
+      "scraped_at": "2026-12-02T08:42:13.103545+05:30"
     },
     {
       "model": "Oppo Reno 16",
@@ -3343,7 +3343,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:09:38.670909+05:30"
+      "scraped_at": "2026-12-02T08:44:57.576894+05:30"
     },
     {
       "model": "Oppo Reno 16c",
@@ -3358,10 +3358,10 @@
       "model": "Oppo Reno 16C",
       "brand": "Oppo",
       "type": "comp",
-      "price": "₹1,398",
-      "price_num": 1398,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-07T09:09:45.542468+05:30"
+      "scraped_at": "2026-12-02T08:45:03.597312+05:30"
     },
     {
       "model": "Redmi Note 17",
@@ -3379,7 +3379,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-08-14T08:59:19.195971+05:30"
+      "scraped_at": "2026-12-02T08:50:35.147424+05:30"
     },
     {
       "model": "Vivo S2",
@@ -3551,6 +3551,87 @@
       "price_num": 5000,
       "source": "flipkart",
       "scraped_at": "2026-11-14T12:34:07.114284+05:30"
+    },
+    {
+      "model": "iQOO Z11 5G",
+      "brand": "IQOO",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:40:48.209002+05:30"
+    },
+    {
+      "model": "iQOO Z11xa 5G",
+      "brand": "IQOO",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:40:54.287812+05:30"
+    },
+    {
+      "model": "iQOO Z11 Lite 5G",
+      "brand": "IQOO",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:41:00.305527+05:30"
+    },
+    {
+      "model": "iQOO 15 Apex Edition",
+      "brand": "IQOO",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:41:18.788697+05:30"
+    },
+    {
+      "model": "Oppo F35 5G",
+      "brand": "Oppo",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:47:09.170017+05:30"
+    },
+    {
+      "model": "Oppo F35 Pro 5G",
+      "brand": "Oppo",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:47:15.217650+05:30"
+    },
+    {
+      "model": "Oppo Find X10",
+      "brand": "Oppo",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:47:33.403821+05:30"
+    },
+    {
+      "model": "Oppo Find X10 Pro Max",
+      "brand": "Oppo",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:47:40.087392+05:30"
+    },
+    {
+      "model": "Oppo K14 Plus 5G",
+      "brand": "Oppo",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-02T08:48:42.768905+05:30"
     }
   ]
 }
