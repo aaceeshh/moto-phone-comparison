@@ -1,5 +1,5 @@
 {
-  "last_updated": "06 Dec 2026 18:04 IST",
+  "last_updated": "06 Dec 2026 21:31 IST",
   "total_models": 436,
   "prices_found": 329,
   "prices_missing": 107,
@@ -229,7 +229,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:53:21.128720+05:30"
+      "scraped_at": "2026-12-06T21:20:21.052777+05:30"
     },
     {
       "model": "Samsung S26+",
@@ -238,16 +238,16 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:53:34.314987+05:30"
+      "scraped_at": "2026-12-06T21:20:33.212022+05:30"
     },
     {
       "model": "Samsung S26 Ultra",
       "brand": "Samsung",
       "type": "comp",
-      "price": "₹1,309",
-      "price_num": 1309,
+      "price": "₹1,146",
+      "price_num": 1146,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:53:28.209778+05:30"
+      "scraped_at": "2026-12-06T21:20:27.190449+05:30"
     },
     {
       "model": "Samsung Z Flip 7",
@@ -256,7 +256,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:53:52.069935+05:30"
+      "scraped_at": "2026-12-06T21:20:51.287751+05:30"
     },
     {
       "model": "Samsung Z Flip 7 FE",
@@ -265,7 +265,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:53:59.203472+05:30"
+      "scraped_at": "2026-12-06T21:20:57.566734+05:30"
     },
     {
       "model": "Samsung Z Fold 7",
@@ -274,7 +274,7 @@
       "price": "₹1,905",
       "price_num": 1905,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:11.399995+05:30"
+      "scraped_at": "2026-12-06T21:21:09.363604+05:30"
     },
     {
       "model": "OnePlus Nord CE 4 Lite",
@@ -409,7 +409,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:27.633631+05:30"
+      "scraped_at": "2026-12-06T21:30:23.080901+05:30"
     },
     {
       "model": "Redmi Note 14 Pro+ 5G",
@@ -418,7 +418,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:33.860234+05:30"
+      "scraped_at": "2026-12-06T21:30:29.278092+05:30"
     },
     {
       "model": "Redmi Note 15 Pro 5G",
@@ -427,7 +427,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:45.901432+05:30"
+      "scraped_at": "2026-12-06T21:30:40.989090+05:30"
     },
     {
       "model": "Redmi Note 15 Pro+ 5G",
@@ -436,7 +436,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:52.003588+05:30"
+      "scraped_at": "2026-12-06T21:30:47.193487+05:30"
     },
     {
       "model": "POCO X7 Pro 5G",
@@ -463,7 +463,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:04:10.390196+05:30"
+      "scraped_at": "2026-12-06T21:31:05.583699+05:30"
     },
     {
       "model": "Xiaomi 15 Ultra",
@@ -472,7 +472,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:04:16.364304+05:30"
+      "scraped_at": "2026-12-06T21:31:11.365530+05:30"
     },
     {
       "model": "IQOO Neo 10R",
@@ -517,7 +517,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:34.052835+05:30"
+      "scraped_at": "2026-12-06T21:23:28.939264+05:30"
     },
     {
       "model": "Vivo T4 Pro",
@@ -526,25 +526,25 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:21.654140+05:30"
+      "scraped_at": "2026-12-06T21:23:17.116497+05:30"
     },
     {
       "model": "Vivo T4 Ultra",
       "brand": "Vivo",
       "type": "comp",
-      "price": "₹2,226",
-      "price_num": 2226,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:27.640743+05:30"
+      "scraped_at": "2026-12-06T21:23:23.103604+05:30"
     },
     {
       "model": "Vivo V60 5G",
       "brand": "Vivo",
       "type": "comp",
-      "price": "₹5,000",
-      "price_num": 5000,
+      "price": "₹1,188",
+      "price_num": 1188,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:42.540378+05:30"
+      "scraped_at": "2026-12-06T21:24:34.199609+05:30"
     },
     {
       "model": "Vivo X300",
@@ -553,7 +553,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:05.527852+05:30"
+      "scraped_at": "2026-12-06T21:25:51.461863+05:30"
     },
     {
       "model": "Oppo K13 5G",
@@ -661,7 +661,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:53.173603+05:30"
+      "scraped_at": "2026-12-06T21:21:52.394326+05:30"
     },
     {
       "model": "Tecno Phantom V Fold 2 5G",
@@ -670,7 +670,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:17.224461+05:30"
+      "scraped_at": "2026-12-06T21:21:15.652596+05:30"
     },
     {
       "model": "iPhone 16 128GB",
@@ -1495,10 +1495,10 @@
       "model": "Tecno Pop 9 4G",
       "brand": "Tecno",
       "type": "comp",
-      "price": "₹1,199",
-      "price_num": 1199,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:23.216498+05:30"
+      "scraped_at": "2026-12-06T21:21:22.140958+05:30"
     },
     {
       "model": "Tecno Spark Go 2 4G",
@@ -1507,7 +1507,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:20.184070+05:30"
+      "scraped_at": "2026-12-06T21:22:16.433603+05:30"
     },
     {
       "model": "Tecno Pop 9 5G",
@@ -1516,7 +1516,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:29.141521+05:30"
+      "scraped_at": "2026-12-06T21:21:27.986711+05:30"
     },
     {
       "model": "Tecno Spark Go 3 4G",
@@ -1525,7 +1525,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:26.205415+05:30"
+      "scraped_at": "2026-12-06T21:22:22.278817+05:30"
     },
     {
       "model": "Tecno Spark Go 5G",
@@ -1534,7 +1534,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:32.106214+05:30"
+      "scraped_at": "2026-12-06T21:22:28.284271+05:30"
     },
     {
       "model": "Tecno Pova 7",
@@ -1543,7 +1543,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:41.394098+05:30"
+      "scraped_at": "2026-12-06T21:21:40.360643+05:30"
     },
     {
       "model": "Tecno Pova Curve 5G",
@@ -1552,7 +1552,7 @@
       "price": "₹1,160",
       "price_num": 1160,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:59.042663+05:30"
+      "scraped_at": "2026-12-06T21:21:58.285869+05:30"
     },
     {
       "model": "Tecno Pova 7 Pro",
@@ -1561,7 +1561,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:47.212423+05:30"
+      "scraped_at": "2026-12-06T21:21:46.321837+05:30"
     },
     {
       "model": "Tecno Pova Slim 5G",
@@ -1570,7 +1570,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:07.497227+05:30"
+      "scraped_at": "2026-12-06T21:22:04.293241+05:30"
     },
     {
       "model": "Vivo Y19 5G",
@@ -1579,7 +1579,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:23.326875+05:30"
+      "scraped_at": "2026-12-06T21:26:09.311652+05:30"
     },
     {
       "model": "Vivo Y19s 5G",
@@ -1588,7 +1588,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:35.194681+05:30"
+      "scraped_at": "2026-12-06T21:26:21.043419+05:30"
     },
     {
       "model": "Vivo T4 Lite 5G",
@@ -1597,7 +1597,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:15.632120+05:30"
+      "scraped_at": "2026-12-06T21:23:10.716036+05:30"
     },
     {
       "model": "Vivo T5x",
@@ -1606,7 +1606,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:04.773115+05:30"
+      "scraped_at": "2026-12-06T21:23:58.841790+05:30"
     },
     {
       "model": "Vivo Y31 5G",
@@ -1615,7 +1615,7 @@
       "price": "₹1,255",
       "price_num": 1255,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:43.699074+05:30"
+      "scraped_at": "2026-12-06T21:27:28.191367+05:30"
     },
     {
       "model": "Vivo Y31 Pro 5G",
@@ -1624,7 +1624,7 @@
       "price": "₹1,255",
       "price_num": 1255,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:49.699314+05:30"
+      "scraped_at": "2026-12-06T21:27:35.391770+05:30"
     },
     {
       "model": "Vivo Y400 5G",
@@ -1633,7 +1633,7 @@
       "price": "₹1,164",
       "price_num": 1164,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:01.712742+05:30"
+      "scraped_at": "2026-12-06T21:27:47.095809+05:30"
     },
     {
       "model": "Vivo Y400 Pro",
@@ -1642,7 +1642,7 @@
       "price": "₹1,257",
       "price_num": 1257,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:07.695472+05:30"
+      "scraped_at": "2026-12-06T21:27:53.245125+05:30"
     },
     {
       "model": "Vivo Y51 Pro 5G",
@@ -1651,7 +1651,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:14.014409+05:30"
+      "scraped_at": "2026-12-06T21:27:59.388857+05:30"
     },
     {
       "model": "Vivo V60e",
@@ -1660,7 +1660,7 @@
       "price": "₹1,209",
       "price_num": 1209,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:48.499526+05:30"
+      "scraped_at": "2026-12-06T21:24:40.004080+05:30"
     },
     {
       "model": "Vivo V50",
@@ -1669,7 +1669,7 @@
       "price": "₹1,205",
       "price_num": 1205,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:29.263973+05:30"
+      "scraped_at": "2026-12-06T21:24:22.415448+05:30"
     },
     {
       "model": "Vivo V70 5G",
@@ -1678,7 +1678,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:54.629315+05:30"
+      "scraped_at": "2026-12-06T21:24:45.810793+05:30"
     },
     {
       "model": "Vivo X200 FE",
@@ -1687,7 +1687,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:46.974067+05:30"
+      "scraped_at": "2026-12-06T21:25:33.830398+05:30"
     },
     {
       "model": "Vivo X200T",
@@ -1696,7 +1696,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:58.746540+05:30"
+      "scraped_at": "2026-12-06T21:25:45.630989+05:30"
     },
     {
       "model": "Vivo V70 Elite 5G",
@@ -1705,7 +1705,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:00.655813+05:30"
+      "scraped_at": "2026-12-06T21:24:51.817948+05:30"
     },
     {
       "model": "Vivo X300 Pro",
@@ -1714,7 +1714,7 @@
       "price": "₹1,488",
       "price_num": 1488,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:11.381808+05:30"
+      "scraped_at": "2026-12-06T21:25:57.434282+05:30"
     },
     {
       "model": "Vivo X Fold5",
@@ -1723,7 +1723,7 @@
       "price": "₹1,228",
       "price_num": 1228,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:25.992790+05:30"
+      "scraped_at": "2026-12-06T21:25:15.900666+05:30"
     },
     {
       "model": "Redmi A3x",
@@ -1732,7 +1732,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:57.560787+05:30"
+      "scraped_at": "2026-12-06T21:29:53.159388+05:30"
     },
     {
       "model": "Redmi A5",
@@ -1741,7 +1741,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:09.320788+05:30"
+      "scraped_at": "2026-12-06T21:30:05.161200+05:30"
     },
     {
       "model": "Redmi 14C 5G",
@@ -1750,7 +1750,7 @@
       "price": "₹1,203",
       "price_num": 1203,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:33.938584+05:30"
+      "scraped_at": "2026-12-06T21:29:26.412201+05:30"
     },
     {
       "model": "Redmi 13C 5G",
@@ -1759,7 +1759,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:27.680072+05:30"
+      "scraped_at": "2026-12-06T21:29:19.705296+05:30"
     },
     {
       "model": "Redmi A4 5G",
@@ -1768,7 +1768,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:03.476734+05:30"
+      "scraped_at": "2026-12-06T21:29:59.138291+05:30"
     },
     {
       "model": "Redmi 13 5G",
@@ -1777,7 +1777,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:21.133181+05:30"
+      "scraped_at": "2026-12-06T21:29:12.787100+05:30"
     },
     {
       "model": "Redmi 15C 5G",
@@ -1786,7 +1786,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:51.728769+05:30"
+      "scraped_at": "2026-12-06T21:29:45.854476+05:30"
     },
     {
       "model": "Redmi Note 14 5G",
@@ -1795,7 +1795,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:21.588320+05:30"
+      "scraped_at": "2026-12-06T21:30:16.990296+05:30"
     },
     {
       "model": "Redmi 15 5G",
@@ -1804,7 +1804,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:40.113705+05:30"
+      "scraped_at": "2026-12-06T21:29:33.144715+05:30"
     },
     {
       "model": "Redmi Note 15 5G",
@@ -1813,16 +1813,16 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:39.850732+05:30"
+      "scraped_at": "2026-12-06T21:30:35.084671+05:30"
     },
     {
       "model": "Xiaomi 14 Civi",
       "brand": "Xiaomi",
       "type": "comp",
-      "price": "₹1,265",
-      "price_num": 1265,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:04:04.144908+05:30"
+      "scraped_at": "2026-12-06T21:30:59.256331+05:30"
     },
     {
       "model": "Xiaomi 17",
@@ -1831,7 +1831,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:04:22.113167+05:30"
+      "scraped_at": "2026-12-06T21:31:17.334456+05:30"
     },
     {
       "model": "Xiaomi 17 Ultra",
@@ -1840,7 +1840,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:04:28.003762+05:30"
+      "scraped_at": "2026-12-06T21:31:23.324879+05:30"
     },
     {
       "model": "Samsung S24 Plus",
@@ -2236,7 +2236,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:53:46.052914+05:30"
+      "scraped_at": "2026-12-06T21:20:45.080633+05:30"
     },
     {
       "model": "Samsung Z Fold 6",
@@ -2245,16 +2245,16 @@
       "price": "₹1,740",
       "price_num": 1740,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:05.444349+05:30"
+      "scraped_at": "2026-12-06T21:21:03.483653+05:30"
     },
     {
       "model": "Vivo T3 5G",
       "brand": "Vivo",
       "type": "comp",
-      "price": "₹2,226",
-      "price_num": 2226,
+      "price": "₹5,000",
+      "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:38.301153+05:30"
+      "scraped_at": "2026-12-06T21:22:34.360055+05:30"
     },
     {
       "model": "Vivo T3 Lite 5G",
@@ -2263,7 +2263,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:44.479759+05:30"
+      "scraped_at": "2026-12-06T21:22:40.252444+05:30"
     },
     {
       "model": "Vivo T3 Pro",
@@ -2272,7 +2272,7 @@
       "price": "₹2,226",
       "price_num": 2226,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:50.393908+05:30"
+      "scraped_at": "2026-12-06T21:22:46.269787+05:30"
     },
     {
       "model": "Vivo T3 Ultra",
@@ -2281,7 +2281,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:56.597005+05:30"
+      "scraped_at": "2026-12-06T21:22:52.469138+05:30"
     },
     {
       "model": "Vivo T3x 5G",
@@ -2290,7 +2290,7 @@
       "price": "₹1,160",
       "price_num": 1160,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:03.488171+05:30"
+      "scraped_at": "2026-12-06T21:22:58.809444+05:30"
     },
     {
       "model": "Vivo T4 5G",
@@ -2299,7 +2299,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:09.577577+05:30"
+      "scraped_at": "2026-12-06T21:23:04.821285+05:30"
     },
     {
       "model": "Vivo T4x",
@@ -2308,7 +2308,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:40.086505+05:30"
+      "scraped_at": "2026-12-06T21:23:34.790966+05:30"
     },
     {
       "model": "Vivo V40",
@@ -2317,7 +2317,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:10.751520+05:30"
+      "scraped_at": "2026-12-06T21:24:04.834662+05:30"
     },
     {
       "model": "Vivo V40 Pro",
@@ -2326,7 +2326,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:16.811820+05:30"
+      "scraped_at": "2026-12-06T21:24:10.636996+05:30"
     },
     {
       "model": "Vivo V40e",
@@ -2335,7 +2335,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:23.141182+05:30"
+      "scraped_at": "2026-12-06T21:24:16.587567+05:30"
     },
     {
       "model": "Vivo V50e",
@@ -2344,7 +2344,7 @@
       "price": "₹1,152",
       "price_num": 1152,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:57:35.432247+05:30"
+      "scraped_at": "2026-12-06T21:24:28.326346+05:30"
     },
     {
       "model": "Vivo X Fold 3 Pro",
@@ -2353,7 +2353,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:18.854120+05:30"
+      "scraped_at": "2026-12-06T21:25:09.764208+05:30"
     },
     {
       "model": "Vivo X200",
@@ -2362,7 +2362,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:40.952785+05:30"
+      "scraped_at": "2026-12-06T21:25:27.996731+05:30"
     },
     {
       "model": "Vivo X200 Pro",
@@ -2371,7 +2371,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:52.838338+05:30"
+      "scraped_at": "2026-12-06T21:25:39.829745+05:30"
     },
     {
       "model": "Vivo Y11 5G",
@@ -2380,7 +2380,7 @@
       "price": "₹1,205",
       "price_num": 1205,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:17.400287+05:30"
+      "scraped_at": "2026-12-06T21:26:03.457573+05:30"
     },
     {
       "model": "Vivo Y19e",
@@ -2389,7 +2389,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:29.278421+05:30"
+      "scraped_at": "2026-12-06T21:26:15.188052+05:30"
     },
     {
       "model": "Vivo Y200 5G",
@@ -2398,7 +2398,7 @@
       "price": "₹1,142",
       "price_num": 1142,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:41.456433+05:30"
+      "scraped_at": "2026-12-06T21:26:26.784462+05:30"
     },
     {
       "model": "Vivo Y200 Pro 5G",
@@ -2407,16 +2407,16 @@
       "price": "₹1,248",
       "price_num": 1248,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:48.303920+05:30"
+      "scraped_at": "2026-12-06T21:26:32.759781+05:30"
     },
     {
       "model": "Vivo Y200e 5G",
       "brand": "Vivo",
       "type": "comp",
-      "price": "₹1,447",
-      "price_num": 1447,
+      "price": "₹1,250",
+      "price_num": 1250,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:59:54.652691+05:30"
+      "scraped_at": "2026-12-06T21:26:38.851084+05:30"
     },
     {
       "model": "Vivo Y21 5G",
@@ -2425,7 +2425,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:01.054933+05:30"
+      "scraped_at": "2026-12-06T21:26:44.892532+05:30"
     },
     {
       "model": "Vivo Y28 5G",
@@ -2434,7 +2434,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:07.153311+05:30"
+      "scraped_at": "2026-12-06T21:26:52.227744+05:30"
     },
     {
       "model": "Vivo Y28e 5G",
@@ -2443,7 +2443,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:13.027018+05:30"
+      "scraped_at": "2026-12-06T21:26:58.074079+05:30"
     },
     {
       "model": "Vivo Y28s 5G",
@@ -2452,7 +2452,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:19.751935+05:30"
+      "scraped_at": "2026-12-06T21:27:04.028748+05:30"
     },
     {
       "model": "Vivo Y29 5G",
@@ -2461,7 +2461,7 @@
       "price": "₹1,016",
       "price_num": 1016,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:25.617118+05:30"
+      "scraped_at": "2026-12-06T21:27:09.818964+05:30"
     },
     {
       "model": "Vivo Y300 5G",
@@ -2470,7 +2470,7 @@
       "price": "₹1,205",
       "price_num": 1205,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:31.759514+05:30"
+      "scraped_at": "2026-12-06T21:27:15.780508+05:30"
     },
     {
       "model": "Vivo Y300 Plus",
@@ -2479,16 +2479,16 @@
       "price": "₹1,174",
       "price_num": 1174,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:37.683346+05:30"
+      "scraped_at": "2026-12-06T21:27:21.842605+05:30"
     },
     {
       "model": "Vivo Y39 5G",
       "brand": "Vivo",
       "type": "comp",
-      "price": "₹1,244",
-      "price_num": 1244,
+      "price": "₹1,148",
+      "price_num": 1148,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:00:55.649296+05:30"
+      "scraped_at": "2026-12-06T21:27:41.244201+05:30"
     },
     {
       "model": "Vivo Y58 5G",
@@ -2497,7 +2497,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:19.859184+05:30"
+      "scraped_at": "2026-12-06T21:28:05.738562+05:30"
     },
     {
       "model": "Realme 15x 5G",
@@ -2515,7 +2515,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:06.571463+05:30"
+      "scraped_at": "2026-12-06T21:24:57.771714+05:30"
     },
     {
       "model": "Redmi 15A 5G",
@@ -2524,7 +2524,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:45.955997+05:30"
+      "scraped_at": "2026-12-06T21:29:39.622137+05:30"
     },
     {
       "model": "Redmi Note 15 SE 5G",
@@ -2533,7 +2533,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:58.185812+05:30"
+      "scraped_at": "2026-12-06T21:30:53.203230+05:30"
     },
     {
       "model": "OnePlus Nord 6",
@@ -3172,7 +3172,7 @@
       "price": "₹1,160",
       "price_num": 1160,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:03:15.452908+05:30"
+      "scraped_at": "2026-12-06T21:30:11.080681+05:30"
     },
     {
       "model": "Tecno POP X 5G",
@@ -3181,7 +3181,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:54:35.359021+05:30"
+      "scraped_at": "2026-12-06T21:21:34.392985+05:30"
     },
     {
       "model": "Realme Narzo 100 Lite 5G",
@@ -3235,7 +3235,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:26.703719+05:30"
+      "scraped_at": "2026-12-06T21:28:11.675019+05:30"
     },
     {
       "model": "Vivo X300 Ultra",
@@ -3244,7 +3244,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:32.788058+05:30"
+      "scraped_at": "2026-12-06T21:28:17.605844+05:30"
     },
     {
       "model": "Realme 16T 5G",
@@ -3271,7 +3271,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:09.159741+05:30"
+      "scraped_at": "2026-12-06T21:28:59.203522+05:30"
     },
     {
       "model": "Redmi Turbo 5",
@@ -3280,7 +3280,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:14.912873+05:30"
+      "scraped_at": "2026-12-06T21:29:06.131429+05:30"
     },
     {
       "model": "OnePlus Nord CE 6",
@@ -3370,7 +3370,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:02:02.600446+05:30"
+      "scraped_at": "2026-12-06T21:28:52.373834+05:30"
     },
     {
       "model": "POCO M8 Power",
@@ -3388,7 +3388,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:46.755326+05:30"
+      "scraped_at": "2026-12-06T21:23:40.778069+05:30"
     },
     {
       "model": "Redmi Note 17 Pro 5G",
@@ -3397,7 +3397,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:56.746725+05:30"
+      "scraped_at": "2026-12-06T21:28:45.001006+05:30"
     },
     {
       "model": "Realme P4s 5G",
@@ -3460,7 +3460,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:53:40.165321+05:30"
+      "scraped_at": "2026-12-06T21:20:39.190730+05:30"
     },
     {
       "model": "Vivo T5 5G",
@@ -3469,7 +3469,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:58.883586+05:30"
+      "scraped_at": "2026-12-06T21:23:52.700454+05:30"
     },
     {
       "model": "Redmi Note 17 Pro Max",
@@ -3478,7 +3478,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:39.003160+05:30"
+      "scraped_at": "2026-12-06T21:28:23.937107+05:30"
     },
     {
       "model": "Redmi 17 5G",
@@ -3487,7 +3487,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:45.011191+05:30"
+      "scraped_at": "2026-12-06T21:28:30.370096+05:30"
     },
     {
       "model": "Vivo V80 5G",
@@ -3496,7 +3496,7 @@
       "price": "₹1,699",
       "price_num": 1699,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:12.964149+05:30"
+      "scraped_at": "2026-12-06T21:25:03.705610+05:30"
     },
     {
       "model": "Vivo X Fold 6",
@@ -3505,7 +3505,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:58:34.648175+05:30"
+      "scraped_at": "2026-12-06T21:25:21.965339+05:30"
     },
     {
       "model": "Tecno Spark 50s 5G",
@@ -3514,7 +3514,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:55:13.604038+05:30"
+      "scraped_at": "2026-12-06T21:22:10.393029+05:30"
     },
     {
       "model": "Vivo S2 FE",
@@ -3523,7 +3523,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T17:56:52.758636+05:30"
+      "scraped_at": "2026-12-06T21:23:46.710037+05:30"
     },
     {
       "model": "Redmi 17C 5G",
@@ -3532,7 +3532,7 @@
       "price": "₹5,000",
       "price_num": 5000,
       "source": "flipkart",
-      "scraped_at": "2026-12-06T18:01:50.903193+05:30"
+      "scraped_at": "2026-12-06T21:28:37.226856+05:30"
     },
     {
       "model": "Realme P4s Lite",
