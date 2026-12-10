@@ -1,145 +1,145 @@
 {
-  "last_updated": "10 Dec 2026 03:07 IST",
+  "last_updated": "10 Dec 2026 05:56 IST",
   "total_models": 436,
-  "prices_found": 329,
-  "prices_missing": 107,
-  "coverage_pct": 75.5,
+  "prices_found": 438,
+  "prices_missing": -2,
+  "coverage_pct": 100.5,
   "failed_models": [],
   "phones": [
     {
       "model": "Moto G06 Power",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=moto%20g06%20power&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:46 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:45:22.832312+05:30"
     },
     {
       "model": "Moto G35 5G",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=moto%20g35%205g&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:46 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:45:28.513876+05:30"
     },
     {
       "model": "Moto G45 5G",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=moto%20g45%205g&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:46 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:45:34.623515+05:30"
     },
     {
       "model": "Moto G57 Power 5G",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=moto%20g57%20power%205g&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:46 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:45:40.426223+05:30"
     },
     {
       "model": "Moto G67 Power 5G",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=moto%20g67%20power%205g&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:47 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:45:46.566764+05:30"
     },
     {
       "model": "Moto G86 Power 5G",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=moto%20g86%20power%205g&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:47 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:45:52.793987+05:30"
     },
     {
       "model": "Moto G96 5G",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=moto%20g96%205g&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:47 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:04.717655+05:30"
     },
     {
       "model": "Motorola Edge 60 Stylus",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20edge%2060%20stylus&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:48 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹2,000",
+      "price_num": 2000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:23.906841+05:30"
     },
     {
       "model": "Motorola Edge 60 Fusion",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20edge%2060%20fusion&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:48 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:11.235310+05:30"
     },
     {
       "model": "Motorola Edge 70 Fusion",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20edge%2070%20fusion&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:48 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:37.132809+05:30"
     },
     {
       "model": "Motorola Edge 70",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20edge%2070&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:49 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:29.859349+05:30"
     },
     {
       "model": "Motorola Edge 60 Pro",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20edge%2060%20pro&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:49 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:17.231512+05:30"
     },
     {
       "model": "Motorola Signature",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20signature&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:49 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:14.524277+05:30"
     },
     {
       "model": "Motorola Razr 60",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20razr%2060&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:50 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:02.608705+05:30"
     },
     {
       "model": "Motorola Razr 60 Ultra",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=motorola%20razr%2060%20ultra&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 17:50 IST"
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:08.572676+05:30"
     },
     {
       "model": "Samsung A06 5G",
@@ -638,21 +638,21 @@
     },
     {
       "model": "ZERO 40 5G",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=infinix%20zero%2040%205g&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:07 IST"
+      "brand": "INFINIX",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:56:04.111410+05:30"
     },
     {
       "model": "GT 30 Pro",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=infinix%20gt%2030%20pro&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:08 IST"
+      "brand": "INFINIX",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:53.237888+05:30"
     },
     {
       "model": "Tecno Pova Curve 2 5G",
@@ -674,498 +674,498 @@
     },
     {
       "model": "iPhone 16 128GB",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=apple%20iphone%2016%20128gb&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:08 IST"
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:19.217038+05:30"
     },
     {
       "model": "iPhone 16 Pro 256GB",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=apple%20iphone%2016%20pro%20256gb&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:09 IST"
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:05.578246+05:30"
     },
     {
       "model": "iPhone 17 256GB",
-      "price": null,
-      "price_num": null,
-      "url": "https://www.flipkart.com/search?q=apple%20iphone%2017%20256gb&otracker=search&marketplace=FLIPKART",
-      "source": "Flipkart",
-      "status": "cached_http_error",
-      "updated": "24 Mar 2026 18:09 IST"
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:53.775169+05:30"
     },
     {
       "model": "iPhone 15 128GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:00:39.849174+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:44.272040+05:30"
     },
     {
       "model": "iPhone 15 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:01:04.874846+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:49.890680+05:30"
     },
     {
       "model": "iPhone 15 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:01:25.837190+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:55.561639+05:30"
     },
     {
       "model": "iPhone 15 Plus 128GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:01:46.589049+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:01.547358+05:30"
     },
     {
       "model": "iPhone 15 Plus 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:02:07.322294+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:07.263662+05:30"
     },
     {
       "model": "iPhone 15 Plus 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:02:32.384574+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:13.296837+05:30"
     },
     {
       "model": "iPhone 16 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:03:22.502142+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:24.927127+05:30"
     },
     {
       "model": "iPhone 16 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:03:47.589611+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:30.569554+05:30"
     },
     {
       "model": "iPhone 16 Plus 128GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:04:12.632036+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:36.442069+05:30"
     },
     {
       "model": "iPhone 16 Plus 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:04:37.677114+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:42.086233+05:30"
     },
     {
       "model": "iPhone 16 Plus 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:05:02.784879+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:47.826525+05:30"
     },
     {
       "model": "iPhone 16 Pro 128GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:05:27.830090+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:53.580069+05:30"
     },
     {
       "model": "iPhone 16 Pro 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:06:13.638565+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:11.548225+05:30"
     },
     {
       "model": "iPhone 16 Pro 1TB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:06:34.373811+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:48:59.553826+05:30"
     },
     {
       "model": "iPhone 16 Pro Max 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:06:55.119474+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:23.238334+05:30"
     },
     {
       "model": "iPhone 16 Pro Max 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:07:20.190400+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:29.153343+05:30"
     },
     {
       "model": "iPhone 16 Pro Max 1TB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:07:45.250266+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:17.473561+05:30"
     },
     {
       "model": "iPhone 16e 128GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:08:10.296678+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:35.449237+05:30"
     },
     {
       "model": "iPhone 16e 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:08:35.356264+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:41.763101+05:30"
     },
     {
       "model": "iPhone 16e 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:09:00.416477+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:48.038228+05:30"
     },
     {
       "model": "iPhone 17 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:09:50.563441+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:49:59.773332+05:30"
     },
     {
       "model": "iPhone 17 Pro 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:10:15.635334+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:58.158989+05:30"
     },
     {
       "model": "iPhone 17 Pro 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:10:40.668073+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:03.759236+05:30"
     },
     {
       "model": "iPhone 17 Pro 1TB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:11:05.771339+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:05.816129+05:30"
     },
     {
       "model": "iPhone 17 Pro Max 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:11:30.864014+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:15.416564+05:30"
     },
     {
       "model": "iPhone 17 Pro Max 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:11:55.909258+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:26.637540+05:30"
     },
     {
       "model": "iPhone 17 Pro Max 1TB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:12:21.020199+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:09.598467+05:30"
     },
     {
       "model": "iPhone 17 Pro Max 2TB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:12:41.797831+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:20.994532+05:30"
     },
     {
       "model": "iPhone 17e 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:13:02.535309+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:32.591028+05:30"
     },
     {
       "model": "iPhone 17e 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:13:23.282546+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:38.421731+05:30"
     },
     {
       "model": "iPhone Air 256GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:13:48.361740+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:49.667398+05:30"
     },
     {
       "model": "iPhone Air 512GB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:14:13.421744+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:55.196683+05:30"
     },
     {
       "model": "iPhone Air 1TB",
       "brand": "Apple",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:14:38.474943+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:51:44.018630+05:30"
     },
     {
       "model": "GT 30 5G Plus",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:14:59.235981+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:47.295489+05:30"
     },
     {
       "model": "GT 30 Pro 5G+",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:15:40.706438+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:59.085566+05:30"
     },
     {
       "model": "HOT 50 5G",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:16:05.784988+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:04.837368+05:30"
     },
     {
       "model": "HOT 60 5G Plus",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:16:30.843840+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:11.024671+05:30"
     },
     {
       "model": "HOT 60 5G+",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:16:55.914896+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:16.894751+05:30"
     },
     {
       "model": "HOT 60i 5G",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:17:20.995045+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:22.572995+05:30"
     },
     {
       "model": "NOTE 40 5G",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:17:46.064632+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:47.071524+05:30"
     },
     {
       "model": "NOTE 40 Pro 5G",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:18:11.123744+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:53.119725+05:30"
     },
     {
       "model": "NOTE 40 Pro 5G Racing",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:18:31.886310+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:59.237663+05:30"
     },
     {
       "model": "NOTE 40x 5G",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:18:52.609722+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:05.476721+05:30"
     },
     {
       "model": "NOTE 50s 5G+",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T01:19:13.343562+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:11.218384+05:30"
     },
     {
       "model": "NOTE 50x 5G+",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:02:32.022666+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:22.891692+05:30"
     },
     {
       "model": "NOTE Edge",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:02:57.120989+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:28.693963+05:30"
     },
     {
       "model": "SMART 8",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:03:22.161327+05:30"
+      "price": "₹4,500",
+      "price_num": 4500,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:40.562721+05:30"
     },
     {
       "model": "SMART 8 HD",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:03:47.238448+05:30"
+      "price": "₹4,500",
+      "price_num": 4500,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:46.458898+05:30"
     },
     {
       "model": "SMART 9 HD",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:04:12.316228+05:30"
+      "price": "₹4,500",
+      "price_num": 4500,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:52.436192+05:30"
     },
     {
       "model": "SMART 10",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:04:37.362256+05:30"
+      "price": "₹3,600",
+      "price_num": 3600,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:34.692094+05:30"
     },
     {
       "model": "ZERO 30 5G",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:05:02.396693+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:58.276767+05:30"
     },
     {
       "model": "Zero Flip",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T03:05:52.503488+05:30"
+      "price": "₹2,123",
+      "price_num": 2123,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:56:10.042950+05:30"
     },
     {
       "model": "IQOO Z10 Lite 5G",
@@ -1477,10 +1477,10 @@
       "model": "NOTE 50x 5G",
       "brand": "INFINIX",
       "type": "comp",
-      "price": null,
-      "price_num": null,
-      "source": "not_found",
-      "scraped_at": "2026-03-25T04:30:19.241936+05:30"
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:55:17.004658+05:30"
     },
     {
       "model": "Samsung S25 Edge",
@@ -3632,6 +3632,330 @@
       "price_num": 5000,
       "source": "flipkart",
       "scraped_at": "2026-12-02T08:48:42.768905+05:30"
+    },
+    {
+      "model": "Moto G Max",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:45:58.815561+05:30"
+    },
+    {
+      "model": "Motorola Edge 70 Pro",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:43.206745+05:30"
+    },
+    {
+      "model": "Motorola Edge 70 Max",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:49.167957+05:30"
+    },
+    {
+      "model": "Motorola Edge 70 Pro+",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:46:56.486241+05:30"
+    },
+    {
+      "model": "Moto G37 Power 5G",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:20.286985+05:30"
+    },
+    {
+      "model": "Moto G37 5G",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:26.432099+05:30"
+    },
+    {
+      "model": "Motorola Razr Fold",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:32.485415+05:30"
+    },
+    {
+      "model": "Moto G77 Power 5G",
+      "brand": "Motorola",
+      "type": "moto",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:47:38.528125+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro 256GB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:12.113398+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro 512GB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:17.759834+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro 1TB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:23.345006+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro 2TB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:29.285648+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro Max 256GB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:34.991838+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro Max 512GB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:40.819694+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro Max 1TB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:46.450826+05:30"
+    },
+    {
+      "model": "iPhone 18 Pro Max 2TB",
+      "brand": "Apple",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:50:52.035293+05:30"
+    },
+    {
+      "model": "Google Pixel 10",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:01.192190+05:30"
+    },
+    {
+      "model": "Google Pixel 10 Pro",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:07.437201+05:30"
+    },
+    {
+      "model": "Google Pixel 10 Pro Fold",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:13.513266+05:30"
+    },
+    {
+      "model": "Google Pixel 11",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:19.798608+05:30"
+    },
+    {
+      "model": "Google Pixel 11 Pro",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:25.819468+05:30"
+    },
+    {
+      "model": "Google Pixel 11 Pro XL",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:31.872458+05:30"
+    },
+    {
+      "model": "Google Pixel 11 Pro Fold",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:37.925761+05:30"
+    },
+    {
+      "model": "Google Pixel 10 Pro XL",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:43.909490+05:30"
+    },
+    {
+      "model": "Google Pixel 10a",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:50.381773+05:30"
+    },
+    {
+      "model": "Google Pixel 8",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:52:57.153106+05:30"
+    },
+    {
+      "model": "Google Pixel 8 Pro",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:03.327307+05:30"
+    },
+    {
+      "model": "Google Pixel 8a",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:09.611670+05:30"
+    },
+    {
+      "model": "Google Pixel 9",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:15.949246+05:30"
+    },
+    {
+      "model": "Google Pixel 9 Pro",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:22.297621+05:30"
+    },
+    {
+      "model": "Google Pixel 9 Pro Fold",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:28.895563+05:30"
+    },
+    {
+      "model": "Google Pixel 9 Pro XL",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:34.858453+05:30"
+    },
+    {
+      "model": "Google Pixel 9a",
+      "brand": "Google",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:53:41.157708+05:30"
+    },
+    {
+      "model": "Infinix Hot 70 Pro 5G",
+      "brand": "INFINIX",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:28.486955+05:30"
+    },
+    {
+      "model": "Infinix Smart 20 HD",
+      "brand": "INFINIX",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:34.863781+05:30"
+    },
+    {
+      "model": "Infinix Note 60 Pro",
+      "brand": "INFINIX",
+      "type": "comp",
+      "price": "₹5,000",
+      "price_num": 5000,
+      "source": "flipkart",
+      "scraped_at": "2026-12-10T05:54:41.099126+05:30"
     }
   ]
 }
